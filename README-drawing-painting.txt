@@ -1,0 +1,1 @@
+Upload drawing-painting.html and drawing-painting-assets together. Link your existing Drawing & Painting navigation to drawing-painting.html. Suggested artwork titles and descriptions can be edited. The original imaging gallery is included unchanged. No live website was modified.

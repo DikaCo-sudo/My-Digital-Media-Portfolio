@@ -1,0 +1,1 @@
+Extract this ZIP and open index.html. All five videos play directly in Video Editing. Keep all folders together. A sixth project can be added in video-editing.html. Web copies are compressed; originals are unchanged. Publish the extracted files to your hosting platform after reviewing the site.
